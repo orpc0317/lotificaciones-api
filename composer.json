@@ -1,0 +1,17 @@
+{
+    "name": "lotificaciones/api",
+    "description": "REST API for Lotificaciones Employee Management System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Config\\": "config/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
